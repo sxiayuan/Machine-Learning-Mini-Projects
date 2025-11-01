@@ -1,5 +1,3 @@
-/* No, I am NOT explaining my css */
-
 video{
 	max-width:100%;
 }
@@ -32,4 +30,35 @@ h5{
 video {
   -webkit-transform: scaleX(-1);
   transform: scaleX(-1);
+}
+
+
+nav{
+        text-decoration: none !important;
+    text-align: center;
+    color: BLACK;
+    background-color: white; 
+    padding: 25px; 
+    border: 2px;
+    margin: 20px;
+}
+/*
+
+nav{
+    text-align: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+    border: 2px solid #ccc;
+}
+
+nav a {
+    margin: 10px;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 16px;
 }
